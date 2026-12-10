@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Unitflows</title>
-  <meta name="description" content="Unitflows builds simple, focused mobile apps and games. Maker of Core – Workout Planner.">
+  <meta name="description" content="Unitflows builds simple, focused mobile apps and games. Maker of Core – Workout Planner and the sheep herding game Sheep Run.">
   <meta name="theme-color" content="#0d0d0d">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -70,6 +70,14 @@
     .store-apple { display: block; height: 48px; width: auto; flex: none; }
     /* Odznaka Google ma przezroczysty margines – ta sama widoczna wysokość co odznaka Apple */
     .store-google { display: block; height: 72px; width: auto; max-width: none; flex: none; margin: -12px; }
+    /* Zamiast odznak sklepów, dopóki aplikacja nie jest wydana; ta sama wysokość co odznaki */
+    .soon {
+      display: inline-flex; align-items: center; gap: 10px;
+      height: 48px; padding: 0 18px; border: 1px solid #3a3a3a; border-radius: 8px;
+      font-size: 16px; font-weight: 500; color: #fff; white-space: nowrap;
+    }
+    .soon::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .app + .app { margin-top: 20px; }
     .privacy { font-size: 14px; color: var(--muted); text-decoration: none; }
     .privacy:hover { color: var(--text); }
     .contact { font-size: 19px; }
@@ -102,7 +110,7 @@
       <span class="pl">Unitflows projektuje i tworzy aplikacje i gry mobilne skupione na jednym zadaniu – bez zakładania konta.</span>
     </p>
 
-    <h2><span class="en">Apps</span><span class="pl">Aplikacje</span></h2>
+    <h2><span class="en">Apps and games</span><span class="pl">Aplikacje i gry</span></h2>
     <article class="app">
       <div class="app-body">
         <div class="app-head">
@@ -127,6 +135,28 @@
           </a>
         </div>
         <a class="privacy" href="https://jdobek.github.io/core-privacy/" data-href-en="https://jdobek.github.io/core-privacy/#en" data-href-pl="https://jdobek.github.io/core-privacy/#pl">
+          <span class="en">Privacy policy</span><span class="pl">Polityka prywatności</span>
+        </a>
+      </div>
+    </article>
+
+    <article class="app">
+      <div class="app-body">
+        <div class="app-head">
+          <img class="app-icon" src="sheep-run-icon.png" width="88" height="88" alt="Sheep Run app icon">
+          <div>
+            <h3 class="app-name">Sheep Run</h3>
+            <p class="app-kind">Herding Puzzle · <span class="en">100 levels, 5 worlds</span><span class="pl">100 poziomów, 5 światów</span></p>
+          </div>
+        </div>
+        <p class="app-desc">
+          <span class="en">Guide your dog, bark at the right moment and pen the flock before time runs out.</span>
+          <span class="pl">Prowadź psa, szczekaj w dobrym momencie i zagoń stado, zanim skończy się czas.</span>
+        </p>
+      </div>
+      <div class="app-stores">
+        <span class="soon"><span class="en">Coming soon</span><span class="pl">Już wkrótce</span></span>
+        <a class="privacy" href="https://jdobek.github.io/sheep-run-privacy/privacy-policy.html">
           <span class="en">Privacy policy</span><span class="pl">Polityka prywatności</span>
         </a>
       </div>
